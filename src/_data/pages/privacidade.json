@@ -1,0 +1,21 @@
+{
+  "seo": {
+    "title": "Política de Privacidade — QO Caixilharia",
+    "description": "Como a QO Caixilharia trata os seus dados pessoais.",
+    "canonical": "https://qocaixilharia.pt/privacidade.html",
+    "twitterTitle": "QO Caixilharia ",
+    "twitterDescription": "Janelas e portas em PVC e alumínio com isolamento térmico e acústico. Medição e instalação próprias em Setúbal. Orçamento gratuito e sem compromisso."
+  },
+  "titulo": "Política de Privacidade",
+  "nota": "Última atualização: junho de 2025. Modelo a rever por profissional antes de publicação.",
+  "secoes": [
+    { "titulo": "Responsável pelo tratamento", "texto": "A QO Caixilharia, com morada em R. Roberto Ivens 3 5B, 2910-721 Setúbal, é responsável pelo tratamento dos dados pessoais recolhidos através deste site." },
+    { "titulo": "Dados que recolhemos", "texto": "Recolhemos os dados que nos fornece nos formulários de contacto e de subscrição: nome, email, contacto telefónico e o conteúdo da sua mensagem." },
+    { "titulo": "Finalidades e fundamento", "texto": "Os dados são tratados para responder a pedidos de orçamento e contacto e, com o seu consentimento, para envio de newsletter. O fundamento é o seu consentimento e o interesse legítimo na gestão do pedido." },
+    { "titulo": "Partilha de dados", "texto": "Não vendemos os seus dados. Podem ser tratados por prestadores de serviços (por exemplo, alojamento e email) ao abrigo de contrato e apenas para as finalidades indicadas." },
+    { "titulo": "Conservação", "texto": "Conservamos os dados pelo período necessário às finalidades acima e às obrigações legais aplicáveis." },
+    { "titulo": "Os seus direitos", "texto": "Pode aceder, retificar, apagar ou opor-se ao tratamento dos seus dados, bem como retirar o consentimento, contactando geral@qocaixilharia.pt." },
+    { "titulo": "Cookies", "texto": "Este site pode usar cookies para melhorar a experiência de navegação. Pode gerir as preferências no seu navegador." },
+    { "titulo": "Contacto", "texto": "Para qualquer questão sobre privacidade, contacte-nos por geral@qocaixilharia.pt." }
+  ]
+}

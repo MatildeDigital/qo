@@ -1,0 +1,27 @@
+{
+  "name": "qo-caixilharia",
+  "version": "1.0.0",
+  "description": "Website QO Caixilharia — 11ty + TinaCMS",
+  "private": true,
+  "scripts": {
+    "start": "tinacms dev -c \"eleventy --serve --quiet\"",
+    "dev": "tinacms dev -c \"eleventy --serve --quiet\"",
+    "build": "tinacms build && eleventy",
+    "eleventy": "eleventy",
+    "eleventy:serve": "eleventy --serve"
+  },
+  "keywords": [
+    "eleventy",
+    "11ty",
+    "tinacms"
+  ],
+  "author": "Matilde Digital",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  },
+  "dependencies": {
+    "@tinacms/cli": "^1.9.0",
+    "tinacms": "^2.7.0"
+  }
+}

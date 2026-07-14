@@ -1,0 +1,27 @@
+{
+  "seo": {
+    "title": "Catálogos — QO Caixilharia",
+    "description": "Descarregue os catálogos de sistemas em PVC e alumínio.",
+    "canonical": "https://qocaixilharia.pt/catalogos.html",
+    "twitterTitle": "QO Caixilharia ",
+    "twitterDescription": "Janelas e portas em PVC e alumínio com isolamento térmico e acústico. Medição e instalação próprias em Setúbal. Orçamento gratuito e sem compromisso."
+  },
+  "hero": {
+    "title": "Catálogos",
+    "titleAccent": "para descarregar.",
+    "text": "Consulte sistemas, acabamentos e especificações técnicas dos nossos parceiros.",
+    "action": { "label": "Pedir orçamento", "href": "/contato.html" }
+  },
+  "catalogos": {
+    "title": "Os nossos catálogos",
+    "text": "Documentação técnica por material e sistema, pronta a descarregar.",
+    "categorias": ["Categoria", "PVC", "Alumínio", "Ferragens", "Vidros"],
+    "itens": [
+      { "nome": "Catálogo PVC", "imagem": "", "alt": "Catálogo PVC", "ativo": true },
+      { "nome": "Catálogo alumínio", "imagem": "", "alt": "Catálogo alumínio" },
+      { "nome": "Ferragens", "imagem": "", "alt": "Ferragens" },
+      { "nome": "Vidros", "imagem": "", "alt": "Vidros" }
+    ],
+    "cta": { "label": "Ver todos", "href": "#" }
+  }
+}

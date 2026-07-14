@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/produto.njk",
+  "tags": "produtos",
+  "permalink": "/produtos/{{ page.fileSlug }}.html"
+}

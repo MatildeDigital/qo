@@ -1,0 +1,33 @@
+# Dependências
+node_modules/
+
+# Build 11ty
+_site/
+
+# TinaCMS gerado
+tina/__generated__/
+public/admin/
+admin/
+
+# Ambiente
+.env
+.env.local
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Ficheiros HTML originais (pré-migração) — já reproduzidos por src/ + 11ty.
+# Mantidos em disco para referência, mas fora do repositório. Podem ser apagados.
+/index.html
+/blog.html
+/catalogos.html
+/contato.html
+/portfolio.html
+/privacidade.html
+/servicos.html
+/sobre-a-empresa.html
+/solucoes-caixilharia-pvc-aluminio.html
+/sitemap.xml
+/blog posts/
+/aluminio/

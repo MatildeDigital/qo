@@ -1,0 +1,101 @@
+{
+  "nome": "QO Caixilharia",
+  "url": "https://qocaixilharia.pt",
+  "lang": "pt",
+  "brand": {
+    "logo": "/assets/img/logotipo-qo-caixilharia.png",
+    "logoWidth": 131,
+    "logoHeight": 80,
+    "alt": "QO Caixilharia"
+  },
+  "nav": [
+    { "label": "Sobre nós", "href": "/index.html#sobre" },
+    { "label": "Produtos", "href": "/solucoes-caixilharia-pvc-aluminio.html" },
+    { "label": "Portfólio", "href": "/portfolio.html" },
+    { "label": "Serviços", "href": "/servicos.html" },
+    { "label": "Contatos", "href": "/contato.html" }
+  ],
+  "cta": { "label": "Orçamentos", "href": "/contato.html" },
+  "social": [
+    { "network": "facebook", "href": "#", "label": "Facebook" },
+    { "network": "instagram", "href": "#", "label": "Instagram" },
+    { "network": "pinterest", "href": "#", "label": "Pinterest" },
+    { "network": "youtube", "href": "#", "label": "YouTube" },
+    { "network": "linkedin", "href": "#", "label": "LinkedIn" }
+  ],
+  "contactos": {
+    "morada": "Rua da Ponte Velha, 68, Armazém C, Pontes, 2910-315 Setúbal",
+    "mapsUrl": "https://maps.google.com/?q=R.+Roberto+Ivens+3+5B,+2910-721+Setúbal",
+    "telefone": "+351 910 094 805",
+    "telefoneRaw": "+351910094805",
+    "email": "geral@qocaixilharia.pt"
+  },
+  "footer": {
+    "lead": "Caixilharia em PVC e alumínio, com instalação própria em Setúbal e arredores.",
+    "text": "Janelas, portas e sistemas de correr de alto desempenho, do projeto à montagem.",
+    "colunas": [
+      {
+        "titulo": "Soluções em PVC",
+        "links": [
+          { "label": "Janelas", "href": "/solucoes-caixilharia-pvc-aluminio.html" },
+          { "label": "Portas", "href": "/solucoes-caixilharia-pvc-aluminio.html" },
+          { "label": "Sistemas de correr", "href": "/solucoes-caixilharia-pvc-aluminio.html" },
+          { "label": "Portadas e estores", "href": "/solucoes-caixilharia-pvc-aluminio.html" }
+        ]
+      },
+      {
+        "titulo": "Soluções em Alumínio",
+        "links": [
+          { "label": "Janelas", "href": "/solucoes-caixilharia-pvc-aluminio.html" },
+          { "label": "Portas", "href": "/solucoes-caixilharia-pvc-aluminio.html" },
+          { "label": "Sistemas de correr", "href": "/solucoes-caixilharia-pvc-aluminio.html" },
+          { "label": "Gradeamentos", "href": "/solucoes-caixilharia-pvc-aluminio.html" }
+        ]
+      },
+      {
+        "titulo": "Recursos",
+        "links": [
+          { "label": "Blog", "href": "/blog.html" },
+          { "label": "Portfólio", "href": "/portfolio.html" },
+          { "label": "Catálogos", "href": "/catalogos.html" },
+          { "label": "Orçamentos", "href": "/contato.html" }
+        ]
+      }
+    ],
+    "copyright": "Copyright © 2025 QO Caixilharia"
+  },
+  "contactSection": {
+    "title": "Peça o seu orçamento, sem compromisso.",
+    "text": "Conte-nos o que precisa e respondemos com uma proposta clara em poucos dias. Visita técnica e medição incluídas."
+  },
+  "newsletter": {
+    "title": "Subscreva a nossa newsletter",
+    "text": "Dicas de eficiência energética, novidades e projetos. Sem spam."
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "text": "Reunimos as dúvidas mais comuns sobre caixilharia, prazos e instalação.",
+    "items": [
+      {
+        "pergunta": "Quanto tempo demora o fabrico e a instalação?",
+        "resposta": "Depende do sistema e da dimensão da obra. Em média, entre 3 a 5 semanas desde a adjudicação até à montagem."
+      },
+      {
+        "pergunta": "PVC ou alumínio: qual devo escolher?",
+        "resposta": "O PVC oferece excelente isolamento e ótimo custo-benefício; o alumínio permite perfis mais finos e vãos maiores. Ajudamos a escolher conforme o projeto."
+      },
+      {
+        "pergunta": "As janelas evitam a condensação?",
+        "resposta": "Um bom isolamento e vidro duplo reduzem bastante a condensação, sobretudo combinados com ventilação adequada."
+      },
+      {
+        "pergunta": "Dão garantia?",
+        "resposta": "Sim. Os perfis e ferragens têm garantia de fabricante e asseguramos assistência após a instalação."
+      },
+      {
+        "pergunta": "Fazem medição ao domicílio?",
+        "resposta": "Fazemos visita técnica e medição em Setúbal e arredores, sem compromisso."
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{# Secção de subscrição de newsletter #}
+<section class="newsletter">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-5 reveal">
+        <h2 class="mb-3 section-title">{{ site.newsletter.title }}</h2>
+        <p class="mb-4 section-text">{{ site.newsletter.text }}</p>
+        {% include "partials/social.njk" %}
+      </div>
+      <div class="col-lg-7 reveal reveal-d2">
+        <form class="row g-3">
+          <div class="col-12"><input class="form-control" type="text" placeholder="Nome"></div>
+          <div class="col-12"><input class="form-control" type="email" placeholder="Email"></div>
+          <div class="col-12 d-flex flex-column justify-content-between gap-3 flex-sm-row align-items-sm-center">
+            <div class="form-check m-0"><input class="form-check-input" type="checkbox" id="nlPrivacy"><label class="form-check-label" for="nlPrivacy">Li e aceito a <a href="/privacidade.html" style="color:inherit;">Política de Privacidade</a>.</label></div>
+            <button type="submit" class="btn-cta btn--auto">Enviar <span class="btn-arrow"><svg viewbox="0 0 16 16" fill="none"><path d="M5 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

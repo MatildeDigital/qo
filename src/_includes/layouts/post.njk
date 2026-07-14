@@ -1,0 +1,45 @@
+---
+layout: layouts/base.njk
+---
+<section style="padding-top:9rem;padding-bottom:0;">
+  <div class="container">
+    <div class="row d-flex justify-content-start">
+      <div class="col-lg-9 reveal">
+        <ol class="breadcrumb text-decoration-none post-eyebrow">
+          <li class="breadcrumb-item"><a href="/index.html"><span>Home</span></a></li>
+          <li class="breadcrumb-item"><a href="/blog.html"><span>Blog</span></a></li>
+          <li class="breadcrumb-item"><a href="{{ page.url }}"><span>{{ title }}</span></a></li>
+        </ol>
+      </div>
+      <div class="col-lg-9 reveal">
+        <p class="post-eyebrow">{{ categoria }}</p>
+        <h1 class="post-title">{{ title }}</h1>
+        <div class="post-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="17" rx="2"></rect><path d="M3 9h18M8 2v4M16 2v4"></path></svg><span>{{ data | dataPt }}</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="article" style="padding-top:2.5rem;">
+  <div class="container">
+    <div class="row d-flex justify-content-start g-5">
+      <div class="col-lg-8 reveal">
+        {{ content | safe }}
+      </div>
+      <div class="col-lg-4 reveal reveal-d2" style="position: sticky;">
+        <div class="newsletter-box">
+          <h5>{{ site.newsletter.title }}</h5>
+          <form><input class="form-control" type="text" placeholder="Nome"><input class="form-control" type="email" placeholder="Email">
+            <div class="form-check mb-3"><input class="form-check-input" type="checkbox" id="bpPrivacy"><label class="form-check-label" for="bpPrivacy" style="font-size:.8rem;color:rgba(251,245,238,.8);">Li e aceito a Política de Privacidade.</label></div><button class="w-100 btn-cta btn--auto" type="submit">Enviar <span class="btn-arrow"><svg viewbox="0 0 16 16" fill="none"><path d="M5 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button>
+          </form>
+        </div>
+      </div>
+      {%- if imagem %}
+      <div class="col-lg-8 reveal">
+        <div class="post-figure"><img class="img-fluid w-100 h-100" src="{{ imagem }}" alt="{{ title }}"></div>
+      </div>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+{% include "partials/newsletter.njk" %}
+{% include "partials/contact.njk" %}

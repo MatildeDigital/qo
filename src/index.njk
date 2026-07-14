@@ -1,0 +1,102 @@
+---
+layout: layouts/base.njk
+permalink: /index.html
+pageKey: home
+activeNav: "Sobre nós"
+---
+{%- set p = pages.home -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "QO Caixilharia",
+  "description": "Fabrico e instalação de janelas e portas em PVC e alumínio em Setúbal.",
+  "url": "https://www.qocaixilharia.pt",
+  "telephone": "+351910094805",
+  "email": "geral@qocaixilharia.pt",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua da Ponte Velha, 68, Armazém C, Pontes",
+    "postalCode": "2910-315",
+    "addressLocality": "Setúbal",
+    "addressCountry": "PT"
+  },
+  "areaServed": "Setúbal"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "WebSite",
+  "name": "QO Caixilharia",
+  "url": "https://qocaixilharia.pt/"
+}
+</script>
+<section class="hero">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8">
+        <h1 class="hero__title">{{ p.hero.title }} <span class="hero__title-accent">{{ p.hero.titleAccent }}</span></h1>
+        <p class="hero__text">{{ p.hero.text }}</p>
+        <div class="d-flex flex-column gap-3 flex-sm-row hero__actions">
+          {%- for a in p.hero.actions %}
+          <a class="d-flex w-auto flex-row {{ 'btn-green' if a.style == 'green' else 'btn-cta' }}" href="{{ a.href }}">{{ a.label }} <span class="btn-arrow"><svg viewbox="0 0 16 16" fill="none"><path d="M5 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+          {%- endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="produtos">
+  <div class="container">
+    <div class="row align-items-end mb-5 g-4 reveal">
+      <div class="col-lg-6">
+        <h2 class="section-title">{{ p.produtos.title }}</h2>
+      </div>
+      <div class="col-lg-6">
+        <p class="mb-0 section-text">{{ p.produtos.text }}</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 d-flex align-items-center reveal">
+        <ul class="feature-list">
+          {%- for f in p.produtos.features %}
+          <li class="feature-list__item">{{ f }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- for card in p.produtos.cards %}
+      <div class="col-md-4 col-lg-3 reveal reveal-d{{ loop.index }}">
+        <div class="product-card{{ ' product-card--active' if loop.first }}">
+          <h3 class="product-card__title">{{ card.title }}</h3>
+          <p class="product-card__foot">{{ card.foot }}</p>
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{% set parceiros = p.parceiros %}{% include "partials/parceiros.njk" %}
+{% set destaque = p.destaque %}{% include "partials/destaque.njk" %}
+<section id="confianca">
+  <div class="container">
+    <div class="row align-items-end mb-5 g-4 reveal">
+      <div class="col-lg-6">
+        <h2 class="section-title">{{ p.confianca.title }}</h2>
+      </div>
+      <div class="col-lg-6">
+        <p class="mb-0 section-text">{{ p.confianca.text }}</p>
+      </div>
+    </div>
+    <div class="row d-flex justify-content-center g-4">
+      {%- for card in p.confianca.cards %}
+      <div class="col-md-4 col-lg-3 reveal reveal-d{{ loop.index if loop.index <= 3 else 3 }}">
+        <div class="d-flex justify-content-center align-items-center product-card{{ ' product-card--active' if loop.first }}">
+          <h3 class="text-center product-card__title">{{ card.title }}</h3>
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{% include "partials/contact.njk" %}

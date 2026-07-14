@@ -1,0 +1,41 @@
+{
+  "seo": {
+    "title": "Serviços de caixilharia em Setúbal | Medição a instalação | QO Caixilharia",
+    "description": "Medição, fabrico, instalação e assistência de caixilharia em PVC e alumínio. Equipa própria em Setúbal, do projeto à montagem. Orçamento gratuito.",
+    "canonical": "https://qocaixilharia.pt/servicos.html",
+    "keywords": "instalação de janelas Setúbal, medição de janelas, assistência caixilharia, substituição de janelas Setúbal",
+    "twitterTitle": "QO Caixilharia ",
+    "twitterDescription": "Janelas e portas em PVC e alumínio com isolamento térmico e acústico. Medição e instalação próprias em Setúbal. Orçamento gratuito e sem compromisso."
+  },
+  "hero": {
+    "title": "Especialistas em caixilharia",
+    "titleAccent": "em PVC e alumínio",
+    "text": "A QO Caixilharia é uma empresa especializada na instalação de sistemas em alumínio e PVC, com experiência em projetos de habitação e obras públicas. Oferecemos soluções completas e personalizadas — caixilharias, janelas, portas, estores, portões e muito mais — trabalhando com uma ampla variedade de modelos e designs modernos, com múltiplas opções de cor e acabamento.",
+    "action": { "label": "Pedir orçamento", "href": "/contato.html" }
+  },
+  "servicos": {
+    "title": "Os nossos serviços",
+    "text": "Peça um orçamento gratuito e sem compromisso. Fazemos visita técnica e medição em Setúbal, Lisboa e arredores.",
+    "cards": [
+      { "label": "Medição", "texto": "Deslocamo-nos ao local para medir com rigor e perceber o objetivo de cada divisão. A visita técnica é gratuita e sem compromisso, em Setúbal e arredores, e é o passo que evita surpresas no dia da montagem." },
+      { "label": "Fabrico", "texto": "Fabricamos com perfis e ferragens de marcas líderes, com desempenho certificado. Cada janela ou porta é produzida à medida exata do vão, com o vidro, a cor e o tipo de abertura escolhidos." },
+      { "label": "Instalação", "texto": "A montagem é feita pela nossa equipa, com selagens e acabamentos corretos que garantem estanquidade ao ar e à água. Instalação correta, segura e funcional," },
+      { "label": "Assistência", "texto": "Após a instalação, asseguramos assistência e afinação. Os perfis e ferragens têm garantia de fabricante e continuamos disponíveis para o que precisar." }
+    ],
+    "cta": { "label": "Ver mais", "href": "#" }
+  },
+  "parceiros": {
+    "title": "Os melhores sistemas do mercado, à sua disposição.",
+    "text": "Fabricamos com perfis e ferragens de marcas líderes — Strugal, Nazan, Kömmerling, Cortizo, Veka, Schüco, Salamander e Deceuninck — com desempenho certificado e durabilidade comprovada.",
+    "logos": [
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" }
+    ]
+  }
+}

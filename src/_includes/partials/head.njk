@@ -1,0 +1,30 @@
+{#- Meta / SEO. Prioridade: seo passado pela página > pages[pageKey].seo > defaults do site -#}
+{%- set seo = seo or (pages[pageKey].seo if pageKey and pages[pageKey]) or {} -%}
+{%- set metaTitle = site.nome -%}
+{%- if seo.title -%}{%- set metaTitle = seo.title -%}
+{%- elif title -%}{%- set metaTitle = title + " — " + site.nome -%}
+{%- endif -%}
+{%- set metaDesc = seo.description or "" -%}
+{%- set metaCanonical = seo.canonical or (site.url + page.url) -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+<title>{{ metaTitle }}</title>
+<link rel="canonical" href="{{ metaCanonical }}">
+<meta name="description" content="{{ metaDesc }}">
+{%- if seo.keywords %}
+<meta name="keywords" content="{{ seo.keywords }}">
+{%- endif %}
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ seo.ogTitle or metaTitle }}">
+<meta property="og:description" content="{{ seo.ogDescription or metaDesc }}">
+<meta property="og:url" content="{{ metaCanonical }}">
+{%- if seo.ogImage %}
+<meta property="og:image" content="{{ seo.ogImage }}">
+{%- endif %}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ seo.twitterTitle or metaTitle }}">
+<meta name="twitter:description" content="{{ seo.twitterDescription or metaDesc }}">
+<link rel="stylesheet" href="/assets/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap">
+<link rel="stylesheet" href="/assets/css/bss-overrides.css">
+<link rel="stylesheet" href="/assets/css/main.compiled.css">

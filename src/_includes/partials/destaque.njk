@@ -1,0 +1,18 @@
+{# Projeto em destaque — requer a variável `destaque` (eyebrow, titulo, imagem, itens[], galeria[]) #}
+<section id="portfolio" class="project" style="background-image:url('{{ destaque.imagem }}');">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 reveal">
+        <p class="text-uppercase mb-2" style="letter-spacing:.1em;opacity:.8;font-size:.8rem;">{{ destaque.eyebrow }}</p>
+        <h2 class="project__title">{{ destaque.titulo }}</h2>
+      </div>
+      <div class="col-lg-6 reveal reveal-d2">
+        <div class="project__accordion">{% for item in destaque.itens %}<details class="project__item"{% if item.aberto %} open=""{% endif %}>
+          <summary>{{ item.titulo }}</summary>
+          <div class="project__item-body">{{ item.texto }}</div>
+        </details>{% endfor %}</div>
+      </div>
+    </div>
+    <div class="mt-4 project__thumbs reveal reveal-d3">{% for img in destaque.galeria %}<img{% if img.src %} src="{{ img.src }}"{% endif %} alt="{{ img.alt }}">{% endfor %}</div>
+  </div>
+</section>

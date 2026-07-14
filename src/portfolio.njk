@@ -1,0 +1,11 @@
+---
+layout: layouts/base.njk
+permalink: /portfolio.html
+pageKey: portfolio
+activeNav: "Portfólio"
+---
+{%- for obra in collections.obras %}
+{% set destaque = obra.data %}{% include "partials/destaque.njk" %}
+{%- endfor %}
+{% include "partials/faq.njk" %}
+{% include "partials/contact.njk" %}

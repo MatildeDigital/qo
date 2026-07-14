@@ -1,0 +1,21 @@
+{# Rodapé — conteúdo de site.footer e site.contactos #}
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <p class="footer-lead">{{ site.footer.lead }}</p>
+        <p class="mb-4">{{ site.footer.text }}</p>
+        {% include "partials/social.njk" %}
+      </div>
+      {%- for col in site.footer.colunas %}
+      <div class="col-6 col-lg-2 footer-col">
+        <h6>{{ col.titulo }}</h6>{% for link in col.links %}<a href="{{ link.href }}">{{ link.label }}</a>{% endfor %}
+      </div>
+      {%- endfor %}
+      <div class="col-6 col-lg-2 footer-col">
+        <h6>Contatos</h6><a href="{{ site.contactos.mapsUrl }}" target="_blank" rel="noopener">{{ site.contactos.morada }}</a><a href="tel:{{ site.contactos.telefoneRaw }}">{{ site.contactos.telefone }}</a><a href="mailto:{{ site.contactos.email }}">{{ site.contactos.email }}</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>{{ site.footer.copyright }}</span></div>
+</footer>

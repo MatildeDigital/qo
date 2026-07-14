@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html data-bs-theme="light" lang="{{ site.lang }}">
+
+<head>
+  {% include "partials/head.njk" %}
+</head>
+
+<body>
+  {% include "partials/nav.njk" %}
+  {{ content | safe }}
+  {% include "partials/footer.njk" %}
+  <script src="/assets/bootstrap/js/bootstrap.min.js"></script>
+  <script src="/assets/js/main.js"></script>
+</body>
+
+</html>

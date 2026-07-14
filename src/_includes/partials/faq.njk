@@ -1,0 +1,19 @@
+{# Secção de perguntas frequentes — conteúdo de site.faq #}
+<section id="faq" class="faq">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 reveal">
+        <h2 class="mb-3 section-title">{{ site.faq.title }}</h2>
+        <p class="mb-0 section-text">{{ site.faq.text }}</p>
+      </div>
+      <div class="col-lg-8 reveal reveal-d2">
+        {%- for item in site.faq.items %}
+        <details{% if loop.first %} open=""{% endif %}>
+          <summary>{{ item.pergunta }}</summary>
+          <div class="faq__body">{{ item.resposta }}</div>
+        </details>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,40 @@
+---
+layout: layouts/base.njk
+permalink: /contato.html
+pageKey: contato
+activeNav: "Contatos"
+---
+{%- set p = pages.contato -%}
+<div style="height:80px;"></div>
+{% set recipient = p.recipient %}{% include "partials/contact.njk" %}
+<section>
+  <div class="container">
+    <div class="row align-items-end mb-5 g-4 reveal">
+      <div class="col-lg-6">
+        <h2 class="section-title">{{ p.processo.title }}</h2>
+      </div>
+      <div class="col-lg-6">
+        <p class="mb-0 section-text">{{ p.processo.text }}</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 d-flex align-items-center reveal">
+        <ul class="feature-list">
+          {%- for f in p.processo.features %}
+          <li class="feature-list__item">{{ f }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- for card in p.processo.cards %}
+      <div class="col-md-4 col-lg-4 col-xxl-3 reveal reveal-d{{ 1 if loop.first else 2 }}">
+        <div class="product-card product-card--active">
+          <h3 class="product-card__title">{{ card.title }}</h3>
+          <p class="product-card__foot">{{ card.foot }}</p>
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{% include "partials/faq.njk" %}
+<script src="/assets/js/embed/js/smart-forms.min.js"></script>

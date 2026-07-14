@@ -1,0 +1,20 @@
+{# Secção de parceiros/marcas — requer a variável `parceiros` (title, text, logos[]) em contexto #}
+<section>
+  <div class="container">
+    <div class="row align-items-end mb-5 g-4 reveal">
+      <div class="col-lg-7">
+        <h2 class="section-title">{{ parceiros.title }}</h2>
+      </div>
+      <div class="col-lg-5">
+        <p class="mb-0 section-text">{{ parceiros.text }}</p>
+      </div>
+    </div>
+    <div class="row g-3 g-md-4">
+      {%- for logo in parceiros.logos %}
+      <div class="col-6 col-md-3 reveal reveal-d{{ (loop.index0 % 4) + 1 }}">
+        <div class="partner-card">{% if logo.logo %}<img class="img-fluid" src="{{ logo.logo }}" alt="{{ logo.nome }}">{% else %}<span>{{ logo.nome }}</span>{% endif %}</div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

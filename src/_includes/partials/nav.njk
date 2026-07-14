@@ -1,0 +1,16 @@
+{# Navbar — links vêm de site.nav; item ativo via activeNav (label) definido na página #}
+<nav class="navbar navbar-expand-lg fixed-top qo-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/index.html"><img class="img-fluid" width="{{ site.brand.logoWidth }}" height="{{ site.brand.logoHeight }}" src="{{ site.brand.logo }}" alt="{{ site.brand.alt }}"></a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#qoNav" type="button" aria-controls="qoNav" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse justify-content-between" id="qoNav">
+      <span class="d-none d-lg-block navbar-text" style="width:74px;"></span>
+      <ul class="navbar-nav mx-auto my-3 my-lg-0 nav-pill">
+        {%- for item in site.nav %}
+        <li class="nav-item"><a class="nav-link{% if activeNav == item.label %} active{% endif %}" href="{{ item.href }}">{{ item.label }}</a></li>
+        {%- endfor %}
+      </ul>
+      <a class="btn-cta btn--auto" href="{{ site.cta.href }}">{{ site.cta.label }}</a>
+    </div>
+  </div>
+</nav>

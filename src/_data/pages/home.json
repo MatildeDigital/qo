@@ -1,0 +1,75 @@
+{
+  "seo": {
+    "title": "Caixilharia em Setúbal | Janelas e portas em PVC e alumínio | QO Caixilharia",
+    "description": "Janelas e portas em PVC e alumínio com isolamento térmico e acústico. Medição e instalação próprias em Setúbal, Lisboa e arredores. Orçamento gratuito e sem compromisso.",
+    "canonical": "https://qocaixilharia.pt/",
+    "twitterTitle": "QO Caixilharia",
+    "twitterDescription": "Janelas e portas em PVC e alumínio com isolamento térmico e acústico. Medição e instalação próprias em Setúbal. Orçamento gratuito e sem compromisso.",
+    "ogImage": ""
+  },
+  "hero": {
+    "title": "Caixilharia em PVC e alumínio,",
+    "titleAccent": "pensada para durar.",
+    "text": "Janelas, portas e sistemas de correr com isolamento térmico e acústico de alto desempenho. Mais conforto em casa — e menos na fatura da energia.",
+    "actions": [
+      { "label": "Pedir orçamento", "href": "/contato.html", "style": "cta" },
+      { "label": "Ver produtos", "href": "/solucoes-caixilharia-pvc-aluminio.html", "style": "green" }
+    ]
+  },
+  "produtos": {
+    "title": "Soluções à medida, do vão à instalação.",
+    "text": "Trabalhamos PVC e alumínio com vidro duplo ou triplo e ruptura de ponte térmica, escolhendo o sistema certo para cada projeto — habitação, remodelação ou obra nova.",
+    "features": [
+      "Isolamento térmico e acústico",
+      "Eficiência energética",
+      "Durabilidade e baixa manutenção",
+      "Medição e instalação próprias"
+    ],
+    "cards": [
+      { "title": "Janelas", "foot": "Oscilo-batente, batente e fixos" },
+      { "title": "Portas", "foot": "Entrada, interior e pivotantes" },
+      { "title": "Sistemas de correr", "foot": "Correr, elevar-e-correr e minimal" }
+    ]
+  },
+  "parceiros": {
+    "title": "Os melhores sistemas do mercado, à sua disposição.",
+    "text": "Fabricamos com perfis e ferragens de marcas líderes — Kömmerling, Strugal, Cortizo, Veka, Schüco, Nazan, Salamander e Deceuninck — com desempenho certificado e assistência a longo prazo.",
+    "logos": [
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" }
+    ]
+  },
+  "destaque": {
+    "eyebrow": "Portfólio",
+    "titulo": "Motel de Tires",
+    "imagem": "/assets/img/motel-de-tires.jpg",
+    "itens": [
+      { "titulo": "Material Usado", "texto": "Caixilharia em alumínio com ruptura de ponte térmica e vidro duplo de controlo solar." },
+      { "titulo": "Parceiros", "texto": "Perfis e ferragens de marcas certificadas, com garantia de fabricante." }
+    ],
+    "galeria": [
+      { "src": "", "alt": "Obra Motel de Tires" },
+      { "src": "", "alt": "Obra Motel de Tires" },
+      { "src": "", "alt": "Obra Motel de Tires" },
+      { "src": "", "alt": "Obra Motel de Tires" },
+      { "src": "", "alt": "Obra Motel de Tires" },
+      { "src": "", "alt": "Obra Motel de Tires" }
+    ]
+  },
+  "confianca": {
+    "title": "Soluções à medida, do vão à instalação.",
+    "text": "Trabalhamos PVC e alumínio com vidro duplo ou triplo e ruptura de ponte térmica, escolhendo o sistema certo para cada projeto — habitação, remodelação ou obra nova.",
+    "cards": [
+      { "title": "Resposta em 48 horas" },
+      { "title": "Orçamento gratuito e sem compromisso" },
+      { "title": "Garantia de fabricante nos perfis e ferragens" },
+      { "title": "Assistência pós-venda com equipa própria" }
+    ]
+  }
+}

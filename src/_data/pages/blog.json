@@ -1,0 +1,12 @@
+{
+  "seo": {
+    "title": "Blog — QO Caixilharia",
+    "description": "Guias e dicas sobre caixilharia, isolamento e eficiência energética.",
+    "canonical": "https://qocaixilharia.pt/blog.html",
+    "twitterTitle": "QO Caixilharia ",
+    "twitterDescription": "Janelas e portas em PVC e alumínio com isolamento térmico e acústico. Medição e instalação próprias em Setúbal. Orçamento gratuito e sem compromisso."
+  },
+  "eyebrow": "Dicas e guias sobre caixilharia e conforto em casa",
+  "title": "O Nosso Blog",
+  "categorias": ["Categoria", "Guias", "Eficiência", "Manutenção", "Conforto"]
+}

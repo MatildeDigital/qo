@@ -1,0 +1,50 @@
+---
+layout: layouts/base.njk
+permalink: /sobre-a-empresa.html
+pageKey: sobre
+activeNav: "Sobre nós"
+---
+{%- set p = pages.sobre -%}
+<section class="hero hero--page">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8">
+        <h1 class="hero__title">{{ p.hero.title }} <span class="hero__title-accent">{{ p.hero.titleAccent }}</span></h1>
+        <p class="hero__text">{{ p.hero.text }}</p>
+        <div class="d-flex flex-column gap-3 flex-sm-row hero__actions"><a class="w-auto btn-cta" href="{{ p.hero.action.href }}">{{ p.hero.action.label }} <span class="btn-arrow"><svg viewbox="0 0 16 16" fill="none"><path d="M5 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="produtos">
+  <div class="container">
+    <div class="row align-items-end mb-5 g-4 reveal">
+      <div class="col-lg-6">
+        <h2 class="section-title">{{ p.intro.title }}</h2>
+      </div>
+      <div class="col-lg-6">
+        <p class="mb-0 section-text">{{ p.intro.text }}</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 d-flex align-items-center reveal">
+        <ul class="feature-list">
+          {%- for f in p.intro.features %}
+          <li class="feature-list__item">{{ f }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- for card in p.intro.cards %}
+      <div class="col-md-4 col-lg-3 reveal reveal-d{{ loop.index }}">
+        <div class="product-card{{ ' product-card--active' if loop.first }}">
+          <h3 class="product-card__title">{{ card.title }}</h3>
+          <p class="product-card__foot">{{ card.foot }}</p>
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{% set parceiros = p.parceiros %}{% include "partials/parceiros.njk" %}
+{% include "partials/faq.njk" %}
+{% include "partials/contact.njk" %}

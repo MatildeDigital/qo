@@ -1,0 +1,26 @@
+{
+  "seo": {
+    "title": "Contactos e orçamentos | QO Caixilharia — Setúbal",
+    "description": "Peça o seu orçamento de caixilharia em PVC ou alumínio em Setúbal. Resposta em 48 horas, com visita técnica e medição sem compromisso.",
+    "canonical": "https://qocaixilharia.pt/contato.html",
+    "keywords": "orçamento janelas Setúbal e lisboa, contactos QO Caixilharia, orçamento caixilharia Setúbal, pedir orçamento janelas",
+    "twitterTitle": "QO Caixilharia ",
+    "twitterDescription": "Janelas e portas em PVC e alumínio com isolamento térmico e acústico. Medição e instalação próprias em Setúbal. Orçamento gratuito e sem compromisso."
+  },
+  "recipient": "b106e161108d7a9189f9d7dc1bf12ab5",
+  "processo": {
+    "title": "Como trabalhamos consigo.",
+    "text": "Um processo simples e transparente, da primeira chamada à montagem.",
+    "features": [
+      "Resposta em 48 horas",
+      "Medição sem compromisso",
+      "Garantia de fabricante",
+      "Assistência pós-venda"
+    ],
+    "cards": [
+      { "title": "Visita técnica", "foot": "Vamos ao local medir e perceber o objetivo." },
+      { "title": "Orçamento claro", "foot": "Proposta detalhada, sem surpresas." },
+      { "title": "Instalação própria", "foot": "Equipa da casa, do início ao fim." }
+    ]
+  }
+}

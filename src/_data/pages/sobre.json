@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Sobre a QO Caixilharia | Do projeto à montagem em Setúbal",
+    "description": "Empresa de caixilharia em PVC e alumínio em Setúbal, com equipa própria de medição e instalação. Um só parceiro, do produto à montagem.",
+    "canonical": "https://qocaixilharia.pt/sobre-a-empresa.html",
+    "keywords": "sobre QO Caixilharia, empresa de caixilharia Setúbal, caixilharia PVC e alumínio",
+    "twitterTitle": "QO Caixilharia ",
+    "twitterDescription": "Janelas e portas em PVC e alumínio com isolamento térmico e acústico. Medição e instalação próprias em Setúbal. Orçamento gratuito e sem compromisso."
+  },
+  "hero": {
+    "title": "Do projeto",
+    "titleAccent": "à montagem.",
+    "text": "Acompanhamos cada obra de ponta a ponta, com equipa própria de medição e instalação. Um serviço completo, sem intermediários: medimos, fabricamos e instalamos — o que significa um único responsável, prazos cumpridos e um resultado à altura do que combinámos.",
+    "action": { "label": "Pedir orçamento", "href": "/contato.html" }
+  },
+  "intro": {
+    "title": "Um só parceiro, do produto à montagem",
+    "text": "Apostamos num acompanhamento comercial próximo e personalizado, garantindo que cada cliente recebe o atendimento, a atenção e o profissionalismo que merece. Ao escolher a QO Caixilharia, obtém num só parceiro tanto o fornecimento do produto como a instalação profissional — com eficiência e qualidade asseguradas.",
+    "features": [
+      "Orçamentos gratuitos e sem compromisso",
+      "Deslocação ao local do projeto sem custos adicionais.",
+      "Medições precisas, realizadas por técnicos qualificados.",
+      "Fornecimento e montagem profissional: correta, segura e funcional.",
+      "Acompanhamento técnico e comercial em todas as fases do projeto."
+    ],
+    "cards": [
+      { "title": "Um só parceiro, do produto à montagem", "foot": "Produto e instalação profissional num só parceiro, com acompanhamento personalizado." },
+      { "title": "Materiais e marcas de referência", "foot": "Selecionamos as melhores marcas do mercado para garantir durabilidade e fiabilidade em cada obra." },
+      { "title": "A nossa meta", "foot": "Melhoria contínua, produtos premium e clientes satisfeitos — a base de parcerias duradouras." }
+    ]
+  },
+  "parceiros": {
+    "title": "Os melhores sistemas do mercado, à sua disposição.",
+    "text": "Fabricamos com perfis e ferragens de marcas líderes — Strugal, Nazan, Kömmerling, Cortizo, Veka, Schüco, Salamander e Deceuninck — com desempenho certificado e durabilidade comprovada.",
+    "logos": [
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" },
+      { "nome": "Parceiro", "logo": "" }
+    ]
+  }
+}

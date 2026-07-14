@@ -1,0 +1,11 @@
+# Configuração de deploy para Netlify
+# As variáveis NEXT_PUBLIC_TINA_CLIENT_ID, TINA_TOKEN e GITHUB_BRANCH
+# devem ser definidas no painel do Netlify (Site settings → Environment variables),
+# nunca aqui em texto.
+
+[build]
+  command = "npm run build"
+  publish = "_site"
+
+[build.environment]
+  NODE_VERSION = "20"

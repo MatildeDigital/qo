@@ -1,0 +1,65 @@
+{
+  "seo": {
+    "title": "Produtos de caixilharia em PVC e alumínio | QO Caixilharia Setúbal",
+    "description": "Janelas e portas em PVC e alumínio com isolamento térmico e acústico. Medição e instalação próprias em Setúbal. Orçamento gratuito e sem compromisso.",
+    "canonical": "https://qocaixilharia.pt/solucoes-caixilharia-pvc-aluminio.html",
+    "keywords": "caixilharia PVC e alumínio Setúbal, janelas e portas Setúbal , sistemas de correr, estores e portadas",
+    "twitterTitle": "Produtos de caixilharia em PVC e alumínio | QO Caixilharia Setúbal",
+    "twitterDescription": "Janelas, portas, sistemas de correr, estores, portadas e portões em PVC e alumínio. Fabrico e instalação própria em Setúbal. Peça orçamento."
+  },
+  "hero": {
+    "title": "Conheça cada",
+    "titleAccent": "série em detalhe.",
+    "text": "Especificações técnicas, acabamentos e opções de vidro de cada sistema.",
+    "action": { "label": "Pedir orçamento", "href": "/contato.html" }
+  },
+  "produtos": {
+    "title": "Os nossos produtos",
+    "text": "Um serviço completo, sem intermediários: medimos, fabricamos e instalamos.",
+    "categorias": [
+      { "value": "todos", "label": "Todos os produtos" },
+      { "value": "janelas", "label": "Janelas" },
+      { "value": "portas", "label": "Portas" },
+      { "value": "correr", "label": "Sistemas de Correr" },
+      { "value": "sombreamento", "label": "Estores e Sombreamento" },
+      { "value": "redes", "label": "Redes Mosquiteiras" },
+      { "value": "portoes", "label": "Portões" },
+      { "value": "vedacoes", "label": "Vedações" }
+    ],
+    "itens": [
+      { "nome": "Janelas em PVC", "categoria": "janelas", "imagem": "/assets/img/produtos/janelas-pvc.jpg", "alt": "Janelas em PVC com isolamento térmico e acústico em Setúbal" },
+      { "nome": "Janelas em Alumínio", "categoria": "janelas", "imagem": "/assets/img/produtos/janelas-aluminio.jpg", "alt": "Janelas em alumínio com rutura de ponte térmica" },
+      { "nome": "Portas em PVC", "categoria": "portas", "imagem": "/assets/img/produtos/portas-pvc.jpg", "alt": "Portas de entrada em PVC de alta segurança" },
+      { "nome": "Portas em Alumínio", "categoria": "portas", "imagem": "/assets/img/produtos/portas-aluminio.jpg", "alt": "Portas em alumínio para habitação e comércio" },
+      { "nome": "Portas Blindadas", "categoria": "portas", "imagem": "/assets/img/produtos/portas-blindadas.jpg", "alt": "Portas blindadas de alta segurança" },
+      { "nome": "Sistemas de Correr", "categoria": "correr", "imagem": "/assets/img/produtos/sistemas-correr.jpg", "alt": "Sistemas de correr em PVC e alumínio para varandas e terraços" },
+      { "nome": "Estores de Enrolar", "categoria": "sombreamento", "imagem": "/assets/img/produtos/estores-enrolar.jpg", "alt": "Estores de enrolar manuais e motorizados" },
+      { "nome": "Portadas Exteriores", "categoria": "sombreamento", "imagem": "/assets/img/produtos/portadas-exteriores.jpg", "alt": "Portadas exteriores em alumínio" },
+      { "nome": "Veda-luz", "categoria": "sombreamento", "imagem": "/assets/img/produtos/veda-luz.jpg", "alt": "Sistemas veda-luz para escurecimento total" },
+      { "nome": "Cortinas e Blackout", "categoria": "sombreamento", "imagem": "/assets/img/produtos/cortinas-blackout.jpg", "alt": "Cortinas técnicas e blackout" },
+      { "nome": "Redes Mosquiteiras", "categoria": "redes", "imagem": "/assets/img/produtos/redes-mosquiteiras.jpg", "alt": "Redes mosquiteiras fixas, de enrolar e plissadas" },
+      { "nome": "Portões Seccionados", "categoria": "portoes", "imagem": "/assets/img/produtos/portoes-seccionados.jpg", "alt": "Portões seccionados de garagem automatizados" },
+      { "nome": "Portões de Rua", "categoria": "portoes", "imagem": "/assets/img/produtos/portoes-rua.jpg", "alt": "Portões de rua em alumínio, batentes e de correr" },
+      { "nome": "Vedações em Alumínio", "categoria": "vedacoes", "imagem": "/assets/img/produtos/vedacoes-aluminio.jpg", "alt": "Vedações em alumínio para moradias e condomínios" }
+    ],
+    "semResultados": "Sem produtos nesta categoria.",
+    "cta": { "label": "Ver todos os produtos", "href": "/solucoes-caixilharia-pvc-aluminio.html" }
+  },
+  "destaque": {
+    "eyebrow": "Aplicação real",
+    "titulo": "Motel de Tires",
+    "imagem": "/assets/img/motel-de-tires.jpg",
+    "itens": [
+      { "titulo": "Material Usado", "texto": "Caixilharia em alumínio com ruptura de ponte térmica e vidro duplo de controlo solar.", "aberto": true },
+      { "titulo": "Parceiros", "texto": "Perfis e ferragens de marcas certificadas, com garantia de fabricante." }
+    ],
+    "galeria": [
+      { "src": "", "alt": "Obra Motel de Tires" },
+      { "src": "", "alt": "Obra Motel de Tires" },
+      { "src": "", "alt": "Obra Motel de Tires" },
+      { "src": "", "alt": "Obra Motel de Tires" },
+      { "src": "", "alt": "Obra Motel de Tires" },
+      { "src": "", "alt": "Obra Motel de Tires" }
+    ]
+  }
+}
